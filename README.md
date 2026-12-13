@@ -33,5 +33,5 @@ Currently looking for a **junior / internship position** in backend or full-stac
 ### 📫 Contact
 
 - GitHub: [@Kemot1331](https://github.com/Kemot1331)
-- LinkedIn: <!-- add your link -->
-- Email: <!-- add your email -->
+- LinkedIn: [Tomasz Jarzębak](https://www.linkedin.com/in/tomasz-jarz%C4%99bak-0984b6326)
+- Email: tomaszalt6@gmail.com

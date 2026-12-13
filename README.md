@@ -2,8 +2,6 @@
 
 Aspiring backend developer from Poland, focused on Java and Spring Boot. I like building small, complete apps end to end: REST API, database, authentication, and a simple frontend.
 
-Currently looking for a **junior / internship position** in backend or full-stack development. <!-- adjust or remove -->
-
 ### 🛠 Tech I work with
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
